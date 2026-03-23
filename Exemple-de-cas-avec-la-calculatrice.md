@@ -31,7 +31,8 @@ Dans la fenêtre de chat Copilot, nous allons explicitement demander l'aide de n
 ## Étape 3 : Analyse et intégration de la réponse
 
 L'Agent C# Expert va analyser votre demande et vous modifiez le code automatiquement en vous demandant la confirmation de modifier le code.
-![Exemple de prompt avec image](https://image2url.com/r2/default/images/1774236028064-6026fbf1-f4f6-413d-9c0a-23c8431031d1.png)
+<img width="529" height="686" alt="1774236028064-6026fbf1-f4f6-413d-9c0a-23c8431031d1(2)" src="https://github.com/user-attachments/assets/24d3406f-67ce-4141-b0f5-f2e399d5903a" />
+)
 
 
 L'Agent C# Expert va analyser votre demande et vous proposer un bloc de code similaire à celui-ci :
