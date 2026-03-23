@@ -13,7 +13,7 @@ Des agents IA personnalisés configurés pour des expériences spécifiques avec
 
 ### 2. Instructions
 Une vaste bibliothèque de directives (prompts), de normes de codage et de bonnes pratiques.
-* **Comment l'utiliser** : Copiez ces instructions dans le fichier `.github/copilot-instructions.md` de notre projet ou dans les paramètres de votre éditeur (VS Code) pour imposer à l'IA nos standards de qualité.
+* **Comment l'utiliser** : Copiez ces instructions dans le fichier `.github/"nom-au-choix".md` de notre projet ou dans les paramètres de votre éditeur (VS Code) pour imposer à l'IA nos standards de qualité.
 
 ### 3. Skills (Compétences)
 Des dossiers autonomes (*self-contained folders*) qui regroupent des instructions et des ressources pour apprendre à Copilot à exécuter des tâches métier complexes et spécifiques.
